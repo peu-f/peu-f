@@ -1,22 +1,49 @@
-<h1 align="center">Hi 👋, I'm Pedro</h1>
-<h3 align="center">Systems Analysis and Development student in training, towards fullstack. Born in Alagoas and currently residing in Brasília, I have a strong interest in exploring and improving my technology skills.</h3>
+<h1 align="center">Olá, eu sou o Pedro 👋</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=peu-f&label=Profile%20views&color=0e75b6&style=flat" alt="peu-f" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=peu-f" alt="peu-f" /></a> </p>
-
-- 💬 Ask me about **php, laravel...**
-
-- 📫 How to reach me **romulopedro57@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/peu.css" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="peu.css" height="30" width="40" /></a>
+<p align="center">
+  Desenvolvedor web em Brasília-DF<br>
+  <strong>PHP · Laravel · MySQL · HTML · CSS · JavaScript</strong>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left" gap="10px"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<p>
+  Sou desenvolvedor web em Brasília-DF, com formação técnica em
+  Desenvolvimento de Sistemas pelo Senac-DF. Meu foco é criar sistemas
+  simples e úteis para pequenos negócios, usando
+  <strong>PHP, Laravel, MySQL, HTML, CSS e JavaScript</strong>.
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=peu-f&show_icons=true&locale=en&layout=compact" alt="peu-f" /></p>
+<h2>🎯 Meu foco</h2>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=peu-f&show_icons=true&locale=en" alt="peu-f" /></p>
+<p>
+  Sistemas web simples para pequenos negócios: cadastros, painéis
+  administrativos e organização de atendimentos e agendamentos.
+</p>
+
+<p>
+  Durante o curso técnico, participei de projetos acadêmicos em equipe,
+  incluindo um sistema de agendamento para salão de beleza. Essa
+  experiência me deu base em levantamento de requisitos, telas de
+  sistemas e trabalho em equipe.
+</p>
+
+<h2>🛠️ Tecnologias</h2>
+
+<ul>
+  <li><strong>Uso:</strong> PHP, MySQL, HTML, CSS, JavaScript e Git</li>
+  <li><strong>Estou aprofundando:</strong> Laravel, APIs REST e boas práticas de backend</li>
+</ul>
+
+<h2>💼 O que estou buscando</h2>
+
+<p>
+  Oportunidades como desenvolvedor júnior e projetos freelance para
+  pequenos negócios que precisam organizar atendimentos, cadastros e
+  agendamentos.
+</p>
+
+<h2>📬 Contato</h2>
+
+<ul>
+  <li>GitHub: <a href="https://github.com/peu-f">@peu-f</a></li>
+  <li>E-mail: <a href="mailto:romulopedro57@gmail.com">romulopedro57@gmail.com</a></li>
+</ul>
